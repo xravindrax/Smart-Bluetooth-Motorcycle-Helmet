@@ -81,6 +81,22 @@ This hardware architecture supports an optional microcontroller layer programmed
 
 <img width="607" height="800" alt="diagram (1)" src="https://github.com/user-attachments/assets/dd958dd3-4b57-41cf-b01d-95031d501708" />
 
+
+---
+
+
+## 🪖 Internal Helmet Integration Architecture
+Unlike bulky external clip-on intercoms, **all electronics are fully integrated inside the helmet's inner liner** for zero aerodynamic drag and a clean OEM appearance:
+
+* **Stealth Cavity Mounting:** The Bluetooth receiver (`BC417143BQN`), `PAM8403` stereo amplifier, and charging circuitry sit tucked inside the lower rear neck-roll cavity behind the comfort padding—preserving the structural integrity of the protective EPS foam.
+* **Flush Ear-Pocket Speakers:** Dual 3" / slim helmet drivers are recessed into the left and right ear pockets with concealed wire routing along the inner liner channels.
+* **Accessible Type-C Charging:** The USB Type-C charging port is positioned along the lower rear trim for effortless plug-in charging (~5 hours playback per charge).
+* **Moisture & Battery Isolation:** Boards are insulated with heat-shrink/Kapton tape to prevent sweat-induced shorts, and the Li-Po cell is isolated inside a protective sleeve.
+
+
+---
+
+
 ## 📜 License
 Open-source hardware & software project — feel free to fork, modify, and contribute!
 Made by: RAVINDRA PRIYADARSHI
