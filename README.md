@@ -83,6 +83,4 @@ This hardware architecture supports an optional microcontroller layer programmed
 
 ## 📜 License
 Open-source hardware & software project — feel free to fork, modify, and contribute!
-
-
-<img width="759" height="644" alt="diagram (3)" src="https://github.com/user-attachments/assets/e4de6c42-9b9b-4ad5-aa4a-e4c0f01be723" />
+Made by: RAVINDRA PRIYADARSHI
