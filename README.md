@@ -3,6 +3,8 @@
 A DIY wireless audio, navigation, and rider intercom system built into a motorcycle helmet. Engineered using a **BC417143BQN Bluetooth audio receiver**, a **PAM8403 (HW-104) Class-D stereo amplifier**, **USB Type-C rechargeable power**, and **Arduino IDE / Edge Machine Learning** integration for smart audio control.
 
 ![Circuit Wiring Diagram](assets/circuit-diagram.png)
+<img width="1344" height="756" alt="image_235e9839" src="https://github.com/user-attachments/assets/7f4835fa-3129-463a-8c69-059626b0fc5f" />
+
 
 ---
 
