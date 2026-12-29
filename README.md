@@ -68,5 +68,27 @@ This hardware architecture supports an optional microcontroller layer programmed
 
 ---
 
+flowchart LR
+    subgraph Power["🔋 Power & Charging Unit"]
+        USBC["USB Type-C Port"] --> BMS["TP4056 Charging & 5V Boost"]
+        BAT["3.7V Li-Po Battery\n(~5 Hrs Playback)"] <--> BMS
+    end
+
+    subgraph Wireless["📡 Wireless Audio & Control"]
+        PHONE["📱 Rider Smartphone\n(Music / Nav / Intercom)"] -. "Bluetooth A2DP / HFP" .-> BT["Bluetooth Module\n(BC417143BQN)"]
+        MCU["Arduino / Edge ML Node\n(Voice Commands & Noise Detection)"] <--> BT
+    end
+
+    subgraph Audio["🔊 Amplification & Output"]
+        BT -- "L / GND / R Audio" --> AMP["PAM8403 (HW-104)\n3W+3W Class-D Amp"]
+        AMP -- "L OUT (+/-)" --> SPKL["🎧 Left Helmet Speaker"]
+        AMP -- "R OUT (+/-)" --> SPKR["🎧 Right Helmet Speaker"]
+    end
+
+    BMS -- "5V DC" --> BT
+    BMS -- "5V DC" --> AMP
+    BMS -- "5V DC" --> MCU
+
+
 ## 📜 License
 Open-source hardware & software project — feel free to fork, modify, and contribute!
