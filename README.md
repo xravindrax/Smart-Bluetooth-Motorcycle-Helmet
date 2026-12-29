@@ -99,4 +99,6 @@ Unlike bulky external clip-on intercoms, **all electronics are fully integrated 
 
 ## 📜 License
 Open-source hardware & software project — feel free to fork, modify, and contribute!
+
+---
 Made by: RAVINDRA PRIYADARSHI
