@@ -75,3 +75,36 @@ This hardware architecture supports an optional microcontroller layer programmed
 
 ## 📜 License
 Open-source hardware & software project — feel free to fork, modify, and contribute!
+
+
+
+
+smart-bluetooth-helmet/
+├── README.md                          # Main project overview, BOM, and wiring guide
+├── LICENSE                            # MIT or CERN-OHL-P (Open Hardware License)
+├── .gitignore                         # Ignore Arduino build artifacts & OS temp files
+│
+├── assets/                            # Images & visuals embedded in README.md
+│   ├── circuit-diagram.png            # Full hardware wiring diagram
+│   ├── helmet-mounted-preview.jpg     # Photo of finished pod mounted on helmet
+│   └── enclosure-render.png           # 3D render of the side-pod case
+│
+├── src/                               # Firmware & Edge ML source code (Arduino IDE)
+│   └── bluetooth_helmet_ml/
+│       ├── bluetooth_helmet_ml.ino    # Main Arduino sketch (Audio + ML inference)
+│       ├── config.h                   # Pin definitions, thresholds & audio gain settings
+│       └── edge_impulse_model.h       # Exported TinyML wake-word / wind-noise model
+│
+├── schematics/                        # Electrical diagrams & PCB files
+│   ├── wiring_diagram.pdf             # Printable high-res wiring sheet
+│   └── helmet_audio_circuit.fzz       # Fritzing / KiCad schematic file
+│
+├── enclosure/                         # 3D printable side-pod files
+│   ├── helmet_pod_body.scad           # Parametric OpenSCAD source file
+│   ├── helmet_pod_body.stl            # Ready-to-print main housing (with Type-C cutout)
+│   └── helmet_pod_lid.stl             # Snap-fit lid with curved helmet-mount base
+│
+└── docs/                              # Detailed setup & calibration guides
+    ├── ASSEMBLY_GUIDE.md              # Step-by-step soldering & helmet routing guide
+    └── ML_TRAINING.md                 # How the voice/noise ML model was trained
+
